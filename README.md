@@ -1,10 +1,18 @@
 <div align="center">
-  <img width="100%" src="./assets/header-neural-pt.svg" alt="Carlos Eduardo Ribeiro — Engenheiro de IA & Ciência de Dados" />
-</div>
+  <br />
+  <a href="https://github.com/Carlos-Eduardo-Ribeiro">
+    <img width="100%" src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=36&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=960&height=90&lines=Ol%C3%A1%2C+eu+sou+Carlos+Eduardo+Ribeiro!;Graduando+em+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+na+UFRPE;Engenheiro+de+IA+%E2%80%A2+LLMs%2C+RAG+e+AI+Agents;Focado+em+Ci%C3%AAncia+de+Dados+e+Machine+Learning;Experi%C3%AAncia+em+An%C3%A1lise+de+Dados%2C+Python+e+SQL" alt="Apresentação animada - Carlos Eduardo Ribeiro" />
+  </a>
 
-<div align="center">
+  <p>
+    <strong>Inteligência Artificial &nbsp;·&nbsp; Ciência de Dados &nbsp;·&nbsp; LLMs &amp; AI Agents &nbsp;·&nbsp; Análise de Dados</strong>
+  </p>
+
+  <br />
+
   <a href="https://www.linkedin.com/in/carlos-eduardo-7426862a1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:carlos.eduardo.rb18@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <br /><br />
 </div>
 
 ---
@@ -63,7 +71,7 @@ Também tenho experiência prática em **Análise de Dados** — construindo pro
 
 ---
 
-### 🎓 Formação, Idiomas & Métricas
+### 🎓 Formação & Idiomas
 
 - **Formação:** Bacharelado em Ciência da Computação — **UFRPE** *(Jun/2022 – Atual)*
 - **Idiomas:** Português (Nativo) · Inglês (Intermediário) · Espanhol (Intermediário)
