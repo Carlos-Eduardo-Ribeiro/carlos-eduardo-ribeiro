@@ -67,9 +67,3 @@ Também tenho experiência prática em **Análise de Dados** — construindo pro
 
 - **Formação:** Bacharelado em Ciência da Computação — **UFRPE** *(Jun/2022 – Atual)*
 - **Idiomas:** Português (Nativo) · Inglês (Intermediário) · Espanhol (Intermediário)
-
-<div align="center">
-  <br />
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Carlos-Eduardo-Ribeiro&show_icons=true&bg_color=0B1120&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carlos-Eduardo-Ribeiro&layout=compact&bg_color=0B1120&title_color=38BDF8&text_color=E2E8F0&hide_border=true" alt="Linguagens mais usadas" />
-</div>
